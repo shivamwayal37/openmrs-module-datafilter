@@ -200,4 +200,13 @@ public class EntityBasisMap extends BaseOpenmrsObject implements Creatable {
 		dateCreated = date;
 	}
 	
+	/**
+	 * @see java.lang.Object#toString()
+	 */
+	@Override
+	public String toString() {
+		return "EntityBasisMap [entityBasisMapId=" + getEntityBasisMapId() + ", entityIdentifier=" + getEntityIdentifier()
+		        + ", entityType=" + getEntityType() + ", basisIdentifier=" + getBasisIdentifier() + ", basisType="
+		        + getBasisType() + "]";
+	}
 }
